@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Email Confirmed — Harvest</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@600;700&family=Inter:wght@400;500;600&display=swap');
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+    background: #F6F5EC; font-family: 'Inter', system-ui, sans-serif; color: #26302A;
+    padding: 24px;
+  }
+  .card {
+    max-width: 420px; width: 100%; background: white; border-radius: 28px; padding: 40px 32px;
+    text-align: center; box-shadow: 0 20px 50px -20px rgba(38,48,42,0.25);
+  }
+  .wordmark { display: flex; align-items: center; justify-content: center; gap: 8px; margin-bottom: 28px; }
+  .wordmark span { font-family: 'Quicksand'; font-weight: 700; font-size: 20px; color: #2E4A34; }
+  .wordmark .accent { color: #E1A83E; }
+  .check-icon {
+    width: 64px; height: 64px; border-radius: 32px; background: #E5EFDF; display: flex;
+    align-items: center; justify-content: center; margin: 0 auto 20px; font-size: 30px;
+  }
+  h1 { font-family: 'Quicksand'; font-weight: 700; font-size: 22px; color: #2E4A34; margin: 0 0 10px; }
+  p { font-size: 14.5px; color: #7C8A76; line-height: 22px; margin: 0 0 24px; }
+  .hint { font-size: 12px; color: #7C8A76; margin-top: 20px; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="wordmark">
+    <svg width="20" height="20" viewBox="0 0 40 40"><path d="M20 34 V18" stroke="#5B8A57" stroke-width="3.5" stroke-linecap="round"/><path d="M20 22 C10 22 8 12 8 12 C8 12 18 10 20 20" fill="#5B8A57"/><path d="M20 18 C30 18 32 8 32 8 C32 8 22 6 20 16" fill="#E1A83E"/></svg>
+    <span>harves<span class="accent">t</span></span>
+  </div>
+  <div class="check-icon">✅</div>
+  <h1>Your email is confirmed!</h1>
+  <p>You're all set — head back to the Harvest app and sign in to start sharing your pantry, lists, receipts, and meal calendar with your family.</p>
+  <div class="hint">You can close this tab now.</div>
+</div>
+</body>
+</html>
